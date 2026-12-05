@@ -1,0 +1,6 @@
+{
+  "name": "SaySo",
+  "description": "A lively, Nigerian-inspired real-time multiplayer word-guessing party game for phones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
