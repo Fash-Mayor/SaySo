@@ -158,7 +158,7 @@ export function RevealView({ state, reveal, onSend }: RevealViewProps) {
                       key={mode}
                       type="button"
                       onClick={() => onSend({ type: 'select_mode', mode })}
-                      className={`min-h-[40px] px-2 rounded-lg text-xs font-semibold transition-colors whitespace-nowrap truncate ${
+                      className={`min-h-10 px-2 rounded-lg text-xs font-semibold transition-colors whitespace-nowrap truncate ${
                         state.selectedMode === mode
                           ? 'bg-white text-[#141A16]'
                           : 'text-[#C7D6CE] hover:text-white'
@@ -186,7 +186,7 @@ export function RevealView({ state, reveal, onSend }: RevealViewProps) {
                             mode: state.selectedMode,
                           })
                         }
-                        className="w-full min-h-[48px] px-4 rounded-xl bg-[#0B7A4B] hover:bg-[#0D945A] text-white text-sm font-semibold flex items-center justify-between gap-2 transition-colors"
+                        className="w-full min-h-12 px-4 rounded-xl bg-[#0B7A4B] hover:bg-[#0D945A] text-white text-sm font-semibold flex items-center justify-between gap-2 transition-colors"
                       >
                         <span className="flex items-center gap-2 truncate">
                           <span
@@ -206,7 +206,7 @@ export function RevealView({ state, reveal, onSend }: RevealViewProps) {
                 <button
                   type="button"
                   onClick={() => onSend({ type: 'return_to_lobby' })}
-                  className="w-full min-h-[46px] px-4 rounded-xl bg-white/12 hover:bg-white/20 text-white text-sm font-semibold inline-flex items-center justify-center gap-2 transition-colors"
+                  className="w-full min-h-11 px-4 rounded-xl bg-white/12 hover:bg-white/20 text-white text-sm font-semibold inline-flex items-center justify-center gap-2 transition-colors"
                 >
                   <ArrowLeft className="w-4 h-4" />
                   Back to Lobby (Rotate Reps)
@@ -215,7 +215,7 @@ export function RevealView({ state, reveal, onSend }: RevealViewProps) {
                 <button
                   type="button"
                   onClick={() => onSend({ type: 'end_match' })}
-                  className="w-full min-h-[46px] px-4 rounded-xl bg-[#C81E3A] hover:bg-[#DC2626] text-white text-sm font-semibold inline-flex items-center justify-center gap-2 transition-colors"
+                  className="w-full min-h-11 px-4 rounded-xl bg-[#C81E3A] hover:bg-[#DC2626] text-white text-sm font-semibold inline-flex items-center justify-center gap-2 transition-colors"
                 >
                   <Flag className="w-4 h-4" />
                   End Match

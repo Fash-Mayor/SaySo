@@ -98,11 +98,11 @@ export function isValidColorId(colorId: string): boolean {
   return TEAM_PALETTE.some((c) => c.id === colorId);
 }
 
-/**
- * Colours must be unique across teams until all 10 palette colours are in use.
- * Once all 10 palette colours are used by existing teams, any colour may repeat
- * (with distinct team names still enforced).
- */
+
+// Colours must be unique across teams until all 10 palette colours are in use.
+// Once all 10 palette colours are used by existing teams, any colour may repeat
+// (with distinct team names still enforced).
+
 export function getAvailableColorIds(usedColorIds: string[]): {
   availableIds: string[];
   paletteExhausted: boolean;

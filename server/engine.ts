@@ -40,7 +40,7 @@ export interface ServerActiveTurn {
   endsAt: number;
   durationMs: number;
   currentCard: DeckCard;
-  /** Maps representative playerId -> index into CluesCard.clueCards */
+  // Maps representative playerId -> index into CluesCard.clueCards 
   clueAssignments: Record<string, number>;
   playedWords: PlayedWordRecord[];
   turnScoreDelta: number;
@@ -362,7 +362,7 @@ function removePlayerFromCurrentTeam(room: RoomState, player: Player): void {
     return;
   }
 
-  // Confirmed rule: if captain leaves (even after locking), auto-promote next teammate
+  // If captain leaves (even after locking), auto-promote next teammate
   if (team.captainId === player.id) {
     team.captainId = team.memberIds[0];
   }
@@ -432,7 +432,7 @@ export function setTeamLocked(
     throw new GameError('TURN_ACTIVE', 'Cannot modify team lock during its active turn.');
   }
 
-  // Confirmed rule: no minimum team size required to lock
+  // No minimum team size required to lock
   team.locked = locked;
   if (locked && team.representativeIds.length === 0 && team.memberIds.length > 0) {
     team.representativeIds = [team.captainId];
@@ -755,7 +755,7 @@ export function markWord(
     team.score += pointsDelta;
   }
 
-  // Confirmed rule: wrong & failed skip to the next card immediately (just like correct)
+  // Wrong & failed skip to the next card immediately (just like correct)
   const nextCard = drawNextCard(
     deck,
     room.deckState,
@@ -918,10 +918,10 @@ function projectTurnCardForViewer(
   };
 }
 
-/**
- * Projects authoritative room state strictly filtered for a specific player.
- * Never leaks hidden cards, opponent secrets, or other players' reconnect tokens.
- */
+
+// Projects authoritative room state strictly filtered for a specific player.
+// Never leaks hidden cards, opponent secrets, or other players' reconnect tokens.
+
 export function projectRoomStateForPlayer(
   room: RoomState,
   playerId: string,

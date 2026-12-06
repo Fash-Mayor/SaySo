@@ -27,7 +27,7 @@ export function RulesModal({ open, onClose }: RulesModalProps) {
           <button
             type="button"
             onClick={onClose}
-            className="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-xl text-[#4A554E] hover:bg-[#ECE8DF] transition-colors"
+            className="min-h-11 min-w-11 flex items-center justify-center rounded-xl text-[#4A554E] hover:bg-[#ECE8DF] transition-colors"
             aria-label="Close rules"
           >
             <X className="w-5 h-5" />
@@ -94,7 +94,7 @@ export function RulesModal({ open, onClose }: RulesModalProps) {
           <button
             type="button"
             onClick={onClose}
-            className="w-full min-h-[48px] rounded-xl bg-[#0B7A4B] hover:bg-[#09633C] text-white font-semibold text-sm transition-colors"
+            className="w-full min-h-12 rounded-xl bg-[#0B7A4B] hover:bg-[#09633C] text-white font-semibold text-sm transition-colors"
           >
             Got it, back to game
           </button>

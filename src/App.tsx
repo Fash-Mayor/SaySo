@@ -85,7 +85,7 @@ export default function App() {
               <span aria-hidden="true" className="opacity-40">
                 ·
               </span>
-              <span className="truncate max-w-[120px] sm:max-w-[200px]">
+              <span className="truncate max-w-30 sm:max-w-50">
                 {roomState.me.name}
               </span>
             </div>
@@ -94,7 +94,7 @@ export default function App() {
               <button
                 type="button"
                 onClick={toggleMute}
-                className={`min-h-[44px] min-w-[44px] flex items-center justify-center rounded-xl transition-colors ${
+                className={`min-h-11 min-w-11 flex items-center justify-center rounded-xl transition-colors ${
                   isDarkArena ? 'hover:bg-white/10 text-[#C7D6CE]' : 'hover:bg-[#ECE8DF] text-[#4A554E]'
                 }`}
                 aria-label={muted ? 'Unmute sounds' : 'Mute sounds'}
@@ -105,7 +105,7 @@ export default function App() {
               <button
                 type="button"
                 onClick={() => setRulesOpen(true)}
-                className={`min-h-[44px] min-w-[44px] flex items-center justify-center rounded-xl transition-colors ${
+                className={`min-h-11 min-w-11 flex items-center justify-center rounded-xl transition-colors ${
                   isDarkArena ? 'hover:bg-white/10 text-[#C7D6CE]' : 'hover:bg-[#ECE8DF] text-[#4A554E]'
                 }`}
                 aria-label="Open game rules"
@@ -116,7 +116,7 @@ export default function App() {
               <button
                 type="button"
                 onClick={leaveRoom}
-                className={`min-h-[44px] px-3 rounded-xl text-xs font-semibold inline-flex items-center gap-1.5 transition-colors whitespace-nowrap ${
+                className={`min-h-11 px-3 rounded-xl text-xs font-semibold inline-flex items-center gap-1.5 transition-colors whitespace-nowrap ${
                   isDarkArena
                     ? 'hover:bg-white/10 text-[#FCA5A5]'
                     : 'hover:bg-[#FEF2F2] text-[#C81E3A]'
@@ -153,7 +153,7 @@ export default function App() {
             <button
               type="button"
               onClick={clearError}
-              className="min-h-[36px] min-w-[36px] flex items-center justify-center rounded-lg hover:bg-[#FEE2E2]"
+              className="min-h-9 min-w-9 flex items-center justify-center rounded-lg hover:bg-[#FEE2E2]"
               aria-label="Dismiss message"
             >
               <X className="w-4 h-4" />

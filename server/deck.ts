@@ -47,10 +47,9 @@ function normalizeStringArray(
   return cleaned;
 }
 
-/**
- * Validates raw JSON card data strictly without throwing on bad entries.
- * Returns all valid cards split by mode alongside detailed diagnostics for malformed entries.
- */
+// Validates raw JSON card data strictly without throwing on bad entries.
+// Returns all valid cards split by mode alongside detailed diagnostics for malformed entries.
+
 export function validateDeck(rawData: unknown): ValidatedDeck {
   const issues: DeckValidationIssue[] = [];
   const cards: DeckCard[] = [];
@@ -273,10 +272,10 @@ export function validateDeck(rawData: unknown): ValidatedDeck {
   return { cards, byMode, issues };
 }
 
-/**
- * Compact per-room non-repeating deck state storing only shuffled integer indices.
- * Keeps room memory tiny even when the server deck scales to thousands of cards.
- */
+
+// Compact per-room non-repeating deck state storing only shuffled integer indices.
+// Keeps room memory tiny even when the server deck scales to thousands of cards.
+
 export interface RoomDeckState {
   forbidden: { order: number[]; cursor: number };
   opposites: { order: number[]; cursor: number };

@@ -111,10 +111,10 @@ export interface PlayedWordRecord {
   }>;
 }
 
-/**
- * Role-filtered active card payload sent to clients during an active turn.
- * Active teammates ALWAYS receive `null` here (never any hidden words).
- */
+
+// Role-filtered active card payload sent to clients during an active turn.
+// Active teammates ALWAYS receive `null` here (never any hidden words).
+
 export type VisibleTurnCard =
   | {
       kind: 'forbidden';
@@ -187,7 +187,7 @@ export interface ClientActiveTurn {
   wrongCount: number;
   failedCount: number;
   viewerRole: ViewerRole;
-  /** Strictly `null` for active team's non-representative teammates */
+  // Strictly `null` for active team's non-representative teammates 
   card: VisibleTurnCard | null;
 }
 

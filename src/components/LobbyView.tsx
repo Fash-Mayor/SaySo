@@ -138,7 +138,7 @@ export function LobbyView({ state, onSend }: LobbyViewProps) {
           <button
             type="button"
             onClick={() => copyText(state.roomCode, 'code')}
-            className="min-h-[46px] px-4 py-2 rounded-xl border border-[#D7D2C5] bg-[#FCFBF8] hover:bg-[#F1EFE8] text-sm font-semibold text-[#141A16] inline-flex items-center gap-2 transition-colors whitespace-nowrap"
+            className="min-h-11.5 px-4 py-2 rounded-xl border border-[#D7D2C5] bg-[#FCFBF8] hover:bg-[#F1EFE8] text-sm font-semibold text-[#141A16] inline-flex items-center gap-2 transition-colors whitespace-nowrap"
           >
             {copiedType === 'code' ? (
               <Check className="w-4 h-4 text-[#0B7A4B]" />
@@ -154,7 +154,7 @@ export function LobbyView({ state, onSend }: LobbyViewProps) {
               const url = `${window.location.origin}${window.location.pathname}?room=${state.roomCode}`;
               copyText(url, 'link');
             }}
-            className="min-h-[46px] px-4 py-2 rounded-xl bg-[#0B7A4B] hover:bg-[#09633C] text-sm font-semibold text-white inline-flex items-center gap-2 transition-colors whitespace-nowrap"
+            className="min-h-11.5 px-4 py-2 rounded-xl bg-[#0B7A4B] hover:bg-[#09633C] text-sm font-semibold text-white inline-flex items-center gap-2 transition-colors whitespace-nowrap"
           >
             {copiedType === 'link' ? (
               <Check className="w-4 h-4" />
@@ -194,7 +194,7 @@ export function LobbyView({ state, onSend }: LobbyViewProps) {
                       role="tab"
                       aria-selected={active}
                       onClick={() => onSend({ type: 'select_mode', mode })}
-                      className={`min-h-[46px] px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all whitespace-nowrap truncate ${
+                      className={`min-h-11.5 px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all whitespace-nowrap truncate ${
                         active
                           ? 'bg-white text-[#141A16] shadow-xs'
                           : 'text-[#5A665E] hover:text-[#141A16]'
@@ -231,7 +231,7 @@ export function LobbyView({ state, onSend }: LobbyViewProps) {
                   <button
                     type="button"
                     onClick={() => setShowCreateTeam(true)}
-                    className="min-h-[48px] px-5 py-2.5 rounded-xl bg-[#141A16] hover:bg-[#26312A] text-white text-sm font-semibold inline-flex items-center justify-center gap-2 transition-colors whitespace-nowrap shrink-0"
+                    className="min-h-12 px-5 py-2.5 rounded-xl bg-[#141A16] hover:bg-[#26312A] text-white text-sm font-semibold inline-flex items-center justify-center gap-2 transition-colors whitespace-nowrap shrink-0"
                   >
                     <Plus className="w-4 h-4" />
                     <span>Create a Team</span>
@@ -246,7 +246,7 @@ export function LobbyView({ state, onSend }: LobbyViewProps) {
                     <button
                       type="button"
                       onClick={() => setShowCreateTeam(false)}
-                      className="min-h-[40px] px-3 text-sm font-medium text-[#5A665E] hover:text-[#141A16]"
+                      className="min-h-10 px-3 text-sm font-medium text-[#5A665E] hover:text-[#141A16]"
                     >
                       Cancel
                     </button>
@@ -264,7 +264,7 @@ export function LobbyView({ state, onSend }: LobbyViewProps) {
                       onChange={(e) => setTeamName(e.target.value)}
                       placeholder="e.g. Eko Giants, Coal City Stars, Kano Lions"
                       required
-                      className="w-full min-h-[48px] px-4 rounded-xl border border-[#D7D2C5] bg-[#FCFBF8] text-base text-[#141A16] focus:border-[#0B7A4B]"
+                      className="w-full min-h-12 px-4 rounded-xl border border-[#D7D2C5] bg-[#FCFBF8] text-base text-[#141A16] focus:border-[#0B7A4B]"
                     />
                   </div>
 
@@ -288,7 +288,7 @@ export function LobbyView({ state, onSend }: LobbyViewProps) {
                             type="button"
                             disabled={!allowed}
                             onClick={() => setSelectedColorId(swatch.id)}
-                            className={`min-h-[48px] px-2.5 py-2 rounded-xl border text-left flex items-center gap-2 transition-all ${
+                            className={`min-h-12 px-2.5 py-2 rounded-xl border text-left flex items-center gap-2 transition-all ${
                               chosen
                                 ? 'border-[#141A16] ring-2 ring-[#141A16]/20 bg-[#FCFBF8]'
                                 : allowed
@@ -313,7 +313,7 @@ export function LobbyView({ state, onSend }: LobbyViewProps) {
                   <button
                     type="submit"
                     disabled={!teamName.trim()}
-                    className="w-full min-h-[48px] rounded-xl bg-[#0B7A4B] hover:bg-[#09633C] disabled:bg-[#9BB5A8] text-white font-semibold text-sm transition-colors"
+                    className="w-full min-h-12 rounded-xl bg-[#0B7A4B] hover:bg-[#09633C] disabled:bg-[#9BB5A8] text-white font-semibold text-sm transition-colors"
                   >
                     Create Team & Become Captain
                   </button>
@@ -434,7 +434,7 @@ export function LobbyView({ state, onSend }: LobbyViewProps) {
                                       <button
                                         type="button"
                                         onClick={() => toggleRepresentative(team, memberId)}
-                                        className={`min-h-[36px] px-2.5 rounded-lg text-xs font-semibold inline-flex items-center gap-1 transition-colors whitespace-nowrap ${
+                                        className={`min-h-9 px-2.5 rounded-lg text-xs font-semibold inline-flex items-center gap-1 transition-colors whitespace-nowrap ${
                                           isRep
                                             ? 'bg-[#0B7A4B] text-white'
                                             : 'bg-[#F1EFE8] text-[#4A554E] hover:bg-[#E4E0D4]'
@@ -461,7 +461,7 @@ export function LobbyView({ state, onSend }: LobbyViewProps) {
                                             newCaptainId: memberId,
                                           })
                                         }
-                                        className="min-h-[36px] px-2 rounded-lg text-xs font-medium text-[#5A665E] hover:bg-[#F1EFE8] transition-colors whitespace-nowrap"
+                                        className="min-h-9 px-2 rounded-lg text-xs font-medium text-[#5A665E] hover:bg-[#F1EFE8] transition-colors whitespace-nowrap"
                                         title="Make Captain"
                                       >
                                         Make Captain
@@ -481,7 +481,7 @@ export function LobbyView({ state, onSend }: LobbyViewProps) {
                             <button
                               type="button"
                               onClick={() => onSend({ type: 'join_team', teamId: team.id })}
-                              className="flex-1 min-h-[44px] px-4 rounded-xl bg-[#141A16] hover:bg-[#26312A] text-white text-sm font-semibold transition-colors whitespace-nowrap"
+                              className="flex-1 min-h-11 px-4 rounded-xl bg-[#141A16] hover:bg-[#26312A] text-white text-sm font-semibold transition-colors whitespace-nowrap"
                             >
                               Join {team.name}
                             </button>
@@ -491,7 +491,7 @@ export function LobbyView({ state, onSend }: LobbyViewProps) {
                             <button
                               type="button"
                               onClick={() => onSend({ type: 'leave_team' })}
-                              className="min-h-[44px] px-3.5 rounded-xl border border-[#D7D2C5] text-xs font-semibold text-[#4A554E] hover:bg-[#F5F3EC] inline-flex items-center gap-1.5 transition-colors whitespace-nowrap"
+                              className="min-h-11 px-3.5 rounded-xl border border-[#D7D2C5] text-xs font-semibold text-[#4A554E] hover:bg-[#F5F3EC] inline-flex items-center gap-1.5 transition-colors whitespace-nowrap"
                             >
                               <UserMinus className="w-3.5 h-3.5" />
                               Leave Team
@@ -508,7 +508,7 @@ export function LobbyView({ state, onSend }: LobbyViewProps) {
                                   teamId: team.id,
                                 })
                               }
-                              className={`flex-1 min-h-[44px] px-3.5 rounded-xl text-xs font-semibold inline-flex items-center justify-center gap-1.5 transition-colors whitespace-nowrap ${
+                              className={`flex-1 min-h-11 px-3.5 rounded-xl text-xs font-semibold inline-flex items-center justify-center gap-1.5 transition-colors whitespace-nowrap ${
                                 team.locked
                                   ? 'border border-[#D7D2C5] text-[#141A16] hover:bg-[#F5F3EC]'
                                   : 'bg-[#0B7A4B] hover:bg-[#09633C] text-white'
@@ -539,7 +539,7 @@ export function LobbyView({ state, onSend }: LobbyViewProps) {
                                   mode: state.selectedMode,
                                 })
                               }
-                              className="w-full min-h-[48px] px-4 rounded-xl bg-[#0B7A4B] hover:bg-[#09633C] text-white text-sm font-bold inline-flex items-center justify-center gap-2 transition-colors whitespace-nowrap"
+                              className="w-full min-h-12 px-4 rounded-xl bg-[#0B7A4B] hover:bg-[#09633C] text-white text-sm font-bold inline-flex items-center justify-center gap-2 transition-colors whitespace-nowrap"
                             >
                               <Play className="w-4 h-4 fill-current" />
                               Start 100s Turn ({MODE_LABELS[state.selectedMode].title})
@@ -551,7 +551,7 @@ export function LobbyView({ state, onSend }: LobbyViewProps) {
                             <button
                               type="button"
                               onClick={() => onSend({ type: 'disband_team', teamId: team.id })}
-                              className="min-h-[44px] px-3 rounded-xl text-xs font-medium text-[#C81E3A] hover:bg-[#FEF2F2] inline-flex items-center gap-1 transition-colors whitespace-nowrap"
+                              className="min-h-11 px-3 rounded-xl text-xs font-medium text-[#C81E3A] hover:bg-[#FEF2F2] inline-flex items-center gap-1 transition-colors whitespace-nowrap"
                             >
                               <Trash2 className="w-3.5 h-3.5" />
                               Disband
@@ -592,7 +592,7 @@ export function LobbyView({ state, onSend }: LobbyViewProps) {
                 <button
                   type="button"
                   onClick={() => onSend({ type: 'end_match' })}
-                  className="w-full min-h-[46px] rounded-xl bg-[#C81E3A] hover:bg-[#A61730] text-white text-sm font-semibold transition-colors"
+                  className="w-full min-h-11 rounded-xl bg-[#C81E3A] hover:bg-[#A61730] text-white text-sm font-semibold transition-colors"
                 >
                   End Match & Show Final Standings
                 </button>

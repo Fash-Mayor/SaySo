@@ -84,7 +84,7 @@ export function MatchEndedView({ state, onSend, onLeave }: MatchEndedViewProps) 
           <button
             type="button"
             onClick={() => onSend({ type: 'reset_match' })}
-            className="min-h-[52px] px-6 rounded-xl bg-[#0B7A4B] hover:bg-[#09633C] text-white font-semibold text-base inline-flex items-center justify-center gap-2 transition-colors whitespace-nowrap"
+            className="min-h-13 px-6 rounded-xl bg-[#0B7A4B] hover:bg-[#09633C] text-white font-semibold text-base inline-flex items-center justify-center gap-2 transition-colors whitespace-nowrap"
           >
             <RotateCcw className="w-5 h-5" />
             Play Again With Same Lobby
@@ -98,7 +98,7 @@ export function MatchEndedView({ state, onSend, onLeave }: MatchEndedViewProps) 
         <button
           type="button"
           onClick={onLeave}
-          className="min-h-[52px] px-6 rounded-xl border border-[#D7D2C5] bg-white hover:bg-[#F5F3EC] text-[#141A16] font-semibold text-base transition-colors whitespace-nowrap"
+          className="min-h-13 px-6 rounded-xl border border-[#D7D2C5] bg-white hover:bg-[#F5F3EC] text-[#141A16] font-semibold text-base transition-colors whitespace-nowrap"
         >
           Leave Lobby
         </button>

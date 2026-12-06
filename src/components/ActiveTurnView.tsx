@@ -344,7 +344,7 @@ export function ActiveTurnView({
                 <button
                   type="button"
                   onClick={() => onSend({ type: 'mark_word', outcome: 'correct' })}
-                  className="min-h-[68px] px-5 py-4 rounded-2xl bg-[#0B7A4B] hover:bg-[#0D945A] active:scale-[0.98] text-white font-bold text-base flex items-center justify-center gap-2.5 shadow-lg transition-all"
+                  className="min-h-17 px-5 py-4 rounded-2xl bg-[#0B7A4B] hover:bg-[#0D945A] active:scale-[0.98] text-white font-bold text-base flex items-center justify-center gap-2.5 shadow-lg transition-all"
                 >
                   <Check className="w-6 h-6" />
                   <span>Correct (+1)</span>
@@ -353,7 +353,7 @@ export function ActiveTurnView({
                 <button
                   type="button"
                   onClick={() => onSend({ type: 'mark_word', outcome: 'wrong' })}
-                  className="min-h-[68px] px-5 py-4 rounded-2xl bg-[#334155] hover:bg-[#475569] active:scale-[0.98] text-white font-bold text-base flex items-center justify-center gap-2.5 shadow-lg transition-all"
+                  className="min-h-17 px-5 py-4 rounded-2xl bg-[#334155] hover:bg-[#475569] active:scale-[0.98] text-white font-bold text-base flex items-center justify-center gap-2.5 shadow-lg transition-all"
                 >
                   <SkipForward className="w-5 h-5" />
                   <span>Wrong / Skip (0)</span>
@@ -362,7 +362,7 @@ export function ActiveTurnView({
                 <button
                   type="button"
                   onClick={() => onSend({ type: 'mark_word', outcome: 'failed' })}
-                  className="min-h-[68px] px-5 py-4 rounded-2xl bg-[#C81E3A] hover:bg-[#DC2626] active:scale-[0.98] text-white font-bold text-base flex items-center justify-center gap-2.5 shadow-lg transition-all"
+                  className="min-h-17 px-5 py-4 rounded-2xl bg-[#C81E3A] hover:bg-[#DC2626] active:scale-[0.98] text-white font-bold text-base flex items-center justify-center gap-2.5 shadow-lg transition-all"
                 >
                   <XOctagon className="w-5 h-5" />
                   <span>Failed (-1)</span>

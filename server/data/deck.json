@@ -4,177 +4,326 @@
     "category": "Nigerian Food",
     "mode": "forbidden",
     "saysoWord": "AGEGE BREAD",
-    "forbiddenWords": ["Loaf", "Soft", "Butter", "Ewa Agoyin", "Bakery"]
+    "forbiddenWords": [
+      "Loaf",
+      "Soft",
+      "Butter",
+      "Ewa Agoyin",
+      "Bakery"
+    ]
   },
   {
     "id": "forb-002",
     "category": "Nigerian Food",
     "mode": "forbidden",
     "saysoWord": "PARTY JOLLOF",
-    "forbiddenWords": ["Rice", "Smoky", "Tomato", "Owambe", "Firewood"]
+    "forbiddenWords": [
+      "Rice",
+      "Smoky",
+      "Tomato",
+      "Owambe",
+      "Firewood"
+    ]
   },
   {
     "id": "forb-003",
     "category": "Nigerian Food",
     "mode": "forbidden",
     "saysoWord": "SUYA",
-    "forbiddenWords": ["Meat", "Yaji", "Beef", "Grill", "Aboki"]
+    "forbiddenWords": [
+      "Meat",
+      "Yaji",
+      "Beef",
+      "Grill",
+      "Aboki"
+    ]
   },
   {
     "id": "forb-004",
     "category": "Nigerian Food",
     "mode": "forbidden",
     "saysoWord": "BOLE AND FISH",
-    "forbiddenWords": ["Plantain", "Port Harcourt", "Roasted", "Palm Oil", "Pepper"]
+    "forbiddenWords": [
+      "Plantain",
+      "Port Harcourt",
+      "Roasted",
+      "Palm Oil",
+      "Pepper"
+    ]
   },
   {
     "id": "forb-005",
     "category": "Nigerian Food",
     "mode": "forbidden",
     "saysoWord": "ABACHA",
-    "forbiddenWords": ["African Salad", "Cassava", "Enugu", "Ugba", "Palm Oil"]
+    "forbiddenWords": [
+      "African Salad",
+      "Cassava",
+      "Enugu",
+      "Ugba",
+      "Palm Oil"
+    ]
   },
   {
     "id": "forb-006",
     "category": "Nigerian Food",
     "mode": "forbidden",
     "saysoWord": "MASA",
-    "forbiddenWords": ["Rice", "North", "Kano", "Cake", "Miyan Taushe"]
+    "forbiddenWords": [
+      "Rice",
+      "North",
+      "Kano",
+      "Cake",
+      "Miyan Taushe"
+    ]
   },
   {
     "id": "forb-007",
     "category": "Nigerian Food",
     "mode": "forbidden",
     "saysoWord": "AMALA AND EWEDU",
-    "forbiddenWords": ["Ibadan", "Yam Flour", "Black", "Gbegiri", "Swallow"]
+    "forbiddenWords": [
+      "Ibadan",
+      "Yam Flour",
+      "Black",
+      "Gbegiri",
+      "Swallow"
+    ]
   },
   {
     "id": "forb-008",
     "category": "Nigerian Food",
     "mode": "forbidden",
     "saysoWord": "AFANG SOUP",
-    "forbiddenWords": ["Calabar", "Waterleaf", "Periwinkle", "Akwa Ibom", "Swallow"]
+    "forbiddenWords": [
+      "Calabar",
+      "Waterleaf",
+      "Periwinkle",
+      "Akwa Ibom",
+      "Swallow"
+    ]
   },
   {
     "id": "forb-009",
     "category": "Nigerian Food",
     "mode": "forbidden",
     "saysoWord": "PUFF-PUFF",
-    "forbiddenWords": ["Dough", "Fried", "Sweet", "Small Chops", "Flour"]
+    "forbiddenWords": [
+      "Dough",
+      "Fried",
+      "Sweet",
+      "Small Chops",
+      "Flour"
+    ]
   },
   {
     "id": "forb-010",
     "category": "Nigerian Food",
     "mode": "forbidden",
     "saysoWord": "ZOBO",
-    "forbiddenWords": ["Hibiscus", "Red", "Drink", "Ginger", "Pineapple"]
+    "forbiddenWords": [
+      "Hibiscus",
+      "Red",
+      "Drink",
+      "Ginger",
+      "Pineapple"
+    ]
   },
   {
     "id": "forb-011",
     "category": "Everyday Naija",
     "mode": "forbidden",
     "saysoWord": "NEPA",
-    "forbiddenWords": ["Light", "Power", "Generator", "PHCN", "Electricity"]
+    "forbiddenWords": [
+      "Light",
+      "Power",
+      "Generator",
+      "PHCN",
+      "Electricity"
+    ]
   },
   {
     "id": "forb-012",
     "category": "Everyday Naija",
     "mode": "forbidden",
     "saysoWord": "OWAMBE",
-    "forbiddenWords": ["Party", "Saturday", "Aso Ebi", "Spray", "Wedding"]
+    "forbiddenWords": [
+      "Party",
+      "Saturday",
+      "Aso Ebi",
+      "Spray",
+      "Wedding"
+    ]
   },
   {
     "id": "forb-013",
     "category": "Everyday Naija",
     "mode": "forbidden",
     "saysoWord": "KEKE NAPEP",
-    "forbiddenWords": ["Tricycle", "Three", "Yellow", "Transport", "Marwa"]
+    "forbiddenWords": [
+      "Tricycle",
+      "Three",
+      "Yellow",
+      "Transport",
+      "Marwa"
+    ]
   },
   {
     "id": "forb-014",
     "category": "Everyday Naija",
     "mode": "forbidden",
     "saysoWord": "NYSC",
-    "forbiddenWords": ["Corper", "Khaki", "Camp", "Service", "Allawee"]
+    "forbiddenWords": [
+      "Corper",
+      "Khaki",
+      "Camp",
+      "Service",
+      "Allawee"
+    ]
   },
   {
     "id": "forb-015",
     "category": "Everyday Naija",
     "mode": "forbidden",
     "saysoWord": "PURE WATER",
-    "forbiddenWords": ["Sachet", "Nylon", "Drink", "Cold", "Hawker"]
+    "forbiddenWords": [
+      "Sachet",
+      "Nylon",
+      "Drink",
+      "Cold",
+      "Hawker"
+    ]
   },
   {
     "id": "forb-016",
     "category": "Places & Landmarks",
     "mode": "forbidden",
     "saysoWord": "ZUMA ROCK",
-    "forbiddenWords": ["Abuja", "Niger", "Face", "Stone", "Suleja"]
+    "forbiddenWords": [
+      "Abuja",
+      "Niger",
+      "Face",
+      "Stone",
+      "Suleja"
+    ]
   },
   {
     "id": "forb-017",
     "category": "Places & Landmarks",
     "mode": "forbidden",
     "saysoWord": "OLUMO ROCK",
-    "forbiddenWords": ["Abeokuta", "Ogun", "Climb", "Cave", "Egba"]
+    "forbiddenWords": [
+      "Abeokuta",
+      "Ogun",
+      "Climb",
+      "Cave",
+      "Egba"
+    ]
   },
   {
     "id": "forb-018",
     "category": "Places & Landmarks",
     "mode": "forbidden",
     "saysoWord": "THIRD MAINLAND BRIDGE",
-    "forbiddenWords": ["Lagos", "Water", "Traffic", "Island", "Mainland"]
+    "forbiddenWords": [
+      "Lagos",
+      "Water",
+      "Traffic",
+      "Island",
+      "Mainland"
+    ]
   },
   {
     "id": "forb-019",
     "category": "Places & Landmarks",
     "mode": "forbidden",
     "saysoWord": "OBUDU MOUNTAIN RESORT",
-    "forbiddenWords": ["Cross River", "Cable Car", "Cold", "Hill", "Ranch"]
+    "forbiddenWords": [
+      "Cross River",
+      "Cable Car",
+      "Cold",
+      "Hill",
+      "Ranch"
+    ]
   },
   {
     "id": "forb-020",
     "category": "Music & Culture",
     "mode": "forbidden",
     "saysoWord": "TALKING DRUM",
-    "forbiddenWords": ["Gangan", "Beat", "Yoruba", "Armpit", "Music"]
+    "forbiddenWords": [
+      "Gangan",
+      "Beat",
+      "Yoruba",
+      "Armpit",
+      "Music"
+    ]
   },
   {
     "id": "forb-021",
     "category": "Music & Culture",
     "mode": "forbidden",
     "saysoWord": "AFROBEATS",
-    "forbiddenWords": ["Music", "Burna", "Wizkid", "Davido", "Lagos"]
+    "forbiddenWords": [
+      "Music",
+      "Burna",
+      "Wizkid",
+      "Davido",
+      "Lagos"
+    ]
   },
   {
     "id": "forb-022",
     "category": "Music & Culture",
     "mode": "forbidden",
     "saysoWord": "NOLLYWOOD",
-    "forbiddenWords": ["Movies", "Actors", "Cinema", "Asaba", "Film"]
+    "forbiddenWords": [
+      "Movies",
+      "Actors",
+      "Cinema",
+      "Asaba",
+      "Film"
+    ]
   },
   {
     "id": "forb-023",
     "category": "Naija Slang",
     "mode": "forbidden",
     "saysoWord": "WAHALA",
-    "forbiddenWords": ["Trouble", "Problem", "Stress", "Drama", "Pidgin"]
+    "forbiddenWords": [
+      "Trouble",
+      "Problem",
+      "Stress",
+      "Drama",
+      "Pidgin"
+    ]
   },
   {
     "id": "forb-024",
     "category": "Naija Slang",
     "mode": "forbidden",
     "saysoWord": "DETTY DECEMBER",
-    "forbiddenWords": ["Christmas", "Concerts", "Holiday", "IJGB", "Party"]
+    "forbiddenWords": [
+      "Christmas",
+      "Concerts",
+      "Holiday",
+      "IJGB",
+      "Party"
+    ]
   },
-
   {
     "id": "opp-001",
     "category": "Everyday Opposites",
     "mode": "opposites",
     "promptWord": "DAY",
     "oppositeWord": "NIGHT",
-    "forbiddenWords": ["Sun", "Morning", "Bright", "Light", "Dark"]
+    "forbiddenWords": [
+      "Sun",
+      "Morning",
+      "Bright",
+      "Light",
+      "Dark"
+    ]
   },
   {
     "id": "opp-002",
@@ -182,7 +331,13 @@
     "mode": "opposites",
     "promptWord": "HARMATTAN",
     "oppositeWord": "RAINY SEASON",
-    "forbiddenWords": ["Dust", "Dry", "Cold", "December", "Wind"]
+    "forbiddenWords": [
+      "Dust",
+      "Dry",
+      "Cold",
+      "December",
+      "Wind"
+    ]
   },
   {
     "id": "opp-003",
@@ -190,7 +345,13 @@
     "mode": "opposites",
     "promptWord": "SOFT",
     "oppositeWord": "HARD",
-    "forbiddenWords": ["Bread", "Pillow", "Gentle", "Easy", "Tough"]
+    "forbiddenWords": [
+      "Bread",
+      "Pillow",
+      "Gentle",
+      "Easy",
+      "Tough"
+    ]
   },
   {
     "id": "opp-004",
@@ -198,7 +359,13 @@
     "mode": "opposites",
     "promptWord": "EARLY",
     "oppositeWord": "LATE",
-    "forbiddenWords": ["Time", "African", "Morning", "Punctual", "Delay"]
+    "forbiddenWords": [
+      "Time",
+      "African",
+      "Morning",
+      "Punctual",
+      "Delay"
+    ]
   },
   {
     "id": "opp-005",
@@ -206,7 +373,13 @@
     "mode": "opposites",
     "promptWord": "SWEET",
     "oppositeWord": "BITTER",
-    "forbiddenWords": ["Sugar", "Leaf", "Taste", "Honey", "Sour"]
+    "forbiddenWords": [
+      "Sugar",
+      "Leaf",
+      "Taste",
+      "Honey",
+      "Sour"
+    ]
   },
   {
     "id": "opp-006",
@@ -214,7 +387,13 @@
     "mode": "opposites",
     "promptWord": "ISLAND",
     "oppositeWord": "MAINLAND",
-    "forbiddenWords": ["Lagos", "Lekki", "Bridge", "Water", "Victoria"]
+    "forbiddenWords": [
+      "Lagos",
+      "Lekki",
+      "Bridge",
+      "Water",
+      "Victoria"
+    ]
   },
   {
     "id": "opp-007",
@@ -222,7 +401,13 @@
     "mode": "opposites",
     "promptWord": "LOUD",
     "oppositeWord": "QUIET",
-    "forbiddenWords": ["Noise", "Speaker", "Generator", "Shout", "Silent"]
+    "forbiddenWords": [
+      "Noise",
+      "Speaker",
+      "Generator",
+      "Shout",
+      "Silent"
+    ]
   },
   {
     "id": "opp-008",
@@ -230,7 +415,13 @@
     "mode": "opposites",
     "promptWord": "CHEAP",
     "oppositeWord": "EXPENSIVE",
-    "forbiddenWords": ["Money", "Price", "Market", "Cost", "Naira"]
+    "forbiddenWords": [
+      "Money",
+      "Price",
+      "Market",
+      "Cost",
+      "Naira"
+    ]
   },
   {
     "id": "opp-009",
@@ -238,7 +429,13 @@
     "mode": "opposites",
     "promptWord": "FULL",
     "oppositeWord": "EMPTY",
-    "forbiddenWords": ["Tank", "Fuel", "Stomach", "Filled", "Space"]
+    "forbiddenWords": [
+      "Tank",
+      "Fuel",
+      "Stomach",
+      "Filled",
+      "Space"
+    ]
   },
   {
     "id": "opp-010",
@@ -246,7 +443,13 @@
     "mode": "opposites",
     "promptWord": "FAST",
     "oppositeWord": "SLOW",
-    "forbiddenWords": ["Speed", "Quick", "Run", "Traffic", "Go-slow"]
+    "forbiddenWords": [
+      "Speed",
+      "Quick",
+      "Run",
+      "Traffic",
+      "Go-slow"
+    ]
   },
   {
     "id": "opp-011",
@@ -254,7 +457,13 @@
     "mode": "opposites",
     "promptWord": "HOT",
     "oppositeWord": "COLD",
-    "forbiddenWords": ["Fire", "Pepper", "Heat", "Ice", "Warm"]
+    "forbiddenWords": [
+      "Fire",
+      "Pepper",
+      "Heat",
+      "Ice",
+      "Warm"
+    ]
   },
   {
     "id": "opp-012",
@@ -262,7 +471,13 @@
     "mode": "opposites",
     "promptWord": "NORTH",
     "oppositeWord": "SOUTH",
-    "forbiddenWords": ["Kano", "Compass", "Direction", "Up", "Region"]
+    "forbiddenWords": [
+      "Kano",
+      "Compass",
+      "Direction",
+      "Up",
+      "Region"
+    ]
   },
   {
     "id": "opp-013",
@@ -270,7 +485,13 @@
     "mode": "opposites",
     "promptWord": "BORROW",
     "oppositeWord": "LEND",
-    "forbiddenWords": ["Loan", "Money", "Take", "Give", "Return"]
+    "forbiddenWords": [
+      "Loan",
+      "Money",
+      "Take",
+      "Give",
+      "Return"
+    ]
   },
   {
     "id": "opp-014",
@@ -278,7 +499,13 @@
     "mode": "opposites",
     "promptWord": "GUEST",
     "oppositeWord": "HOST",
-    "forbiddenWords": ["Visitor", "Party", "Welcome", "House", "Invite"]
+    "forbiddenWords": [
+      "Visitor",
+      "Party",
+      "Welcome",
+      "House",
+      "Invite"
+    ]
   },
   {
     "id": "opp-015",
@@ -286,7 +513,13 @@
     "mode": "opposites",
     "promptWord": "PUBLIC",
     "oppositeWord": "PRIVATE",
-    "forbiddenWords": ["Everyone", "Open", "Secret", "School", "Transport"]
+    "forbiddenWords": [
+      "Everyone",
+      "Open",
+      "Secret",
+      "School",
+      "Transport"
+    ]
   },
   {
     "id": "opp-016",
@@ -294,7 +527,13 @@
     "mode": "opposites",
     "promptWord": "ANCIENT",
     "oppositeWord": "MODERN",
-    "forbiddenWords": ["Old", "History", "Benin", "New", "Past"]
+    "forbiddenWords": [
+      "Old",
+      "History",
+      "Benin",
+      "New",
+      "Past"
+    ]
   },
   {
     "id": "opp-017",
@@ -302,7 +541,13 @@
     "mode": "opposites",
     "promptWord": "VICTORY",
     "oppositeWord": "DEFEAT",
-    "forbiddenWords": ["Win", "Eagles", "Champion", "Lose", "Trophy"]
+    "forbiddenWords": [
+      "Win",
+      "Eagles",
+      "Champion",
+      "Lose",
+      "Trophy"
+    ]
   },
   {
     "id": "opp-018",
@@ -310,9 +555,14 @@
     "mode": "opposites",
     "promptWord": "ABUNDANCE",
     "oppositeWord": "SCARCITY",
-    "forbiddenWords": ["Plenty", "Fuel", "Queue", "Enough", "Shortage"]
+    "forbiddenWords": [
+      "Plenty",
+      "Fuel",
+      "Queue",
+      "Enough",
+      "Shortage"
+    ]
   },
-
   {
     "id": "clues-001",
     "category": "Everyday Naija",
@@ -321,15 +571,30 @@
     "clueCards": [
       {
         "saysoWord": "Lagos Minibus",
-        "forbiddenWords": ["Danfo", "Yellow", "Conductor", "Driver", "Bus"]
+        "forbiddenWords": [
+          "Yellow",
+          "Conductor",
+          "Driver",
+          "Bus"
+        ]
       },
       {
         "saysoWord": "Yellow-and-Blue Commuter Van",
-        "forbiddenWords": ["Danfo", "Lagos", "Passenger", "Fare", "Bus"]
+        "forbiddenWords": [
+          "Lagos",
+          "Passenger",
+          "Fare",
+          "Bus"
+        ]
       },
       {
         "saysoWord": "Oshodi-to-CMS Ride",
-        "forbiddenWords": ["Danfo", "Yellow", "Stop", "Change", "Bus"]
+        "forbiddenWords": [
+          "Yellow",
+          "Stop",
+          "Change",
+          "Bus"
+        ]
       }
     ]
   },
@@ -341,15 +606,30 @@
     "clueCards": [
       {
         "saysoWord": "Cassava Flakes",
-        "forbiddenWords": ["Garri", "Soak", "Eba", "Groundnut", "Water"]
+        "forbiddenWords": [
+          "Soak",
+          "Eba",
+          "Groundnut",
+          "Water"
+        ]
       },
       {
         "saysoWord": "Student Lifesaver Cereal",
-        "forbiddenWords": ["Garri", "Campus", "Milk", "Sugar", "Bowl"]
+        "forbiddenWords": [
+          "Campus",
+          "Milk",
+          "Sugar",
+          "Bowl"
+        ]
       },
       {
         "saysoWord": "Ijebu Pantry Staple",
-        "forbiddenWords": ["Garri", "Sour", "Crisp", "Cassava", "Swallow"]
+        "forbiddenWords": [
+          "Sour",
+          "Crisp",
+          "Cassava",
+          "Swallow"
+        ]
       }
     ]
   },
@@ -361,15 +641,30 @@
     "clueCards": [
       {
         "saysoWord": "Crunchy Fried Dough Cubes",
-        "forbiddenWords": ["Chin-chin", "Snack", "Flour", "Bottle", "Nutmeg"]
+        "forbiddenWords": [
+          "Snack",
+          "Flour",
+          "Bottle",
+          "Nutmeg"
+        ]
       },
       {
         "saysoWord": "Christmas Visitor Treat",
-        "forbiddenWords": ["Chin-chin", "Jar", "Sweet", "Bite", "Holiday"]
+        "forbiddenWords": [
+          "Jar",
+          "Sweet",
+          "Bite",
+          "Holiday"
+        ]
       },
       {
         "saysoWord": "Traffic Hawker Bottled Snack",
-        "forbiddenWords": ["Chin-chin", "Crisp", "Crunchy", "Bag", "Fried"]
+        "forbiddenWords": [
+          "Crisp",
+          "Crunchy",
+          "Bag",
+          "Fried"
+        ]
       }
     ]
   },
@@ -381,15 +676,30 @@
     "clueCards": [
       {
         "saysoWord": "Ceremonial Headwrap",
-        "forbiddenWords": ["Gele", "Tie", "Wedding", "Scarf", "Head"]
+        "forbiddenWords": [
+          "Tie",
+          "Wedding",
+          "Scarf",
+          "Head"
+        ]
       },
       {
         "saysoWord": "Sculpted Party Crown",
-        "forbiddenWords": ["Gele", "Aso Oke", "Pleats", "Owambe", "Fabric"]
+        "forbiddenWords": [
+          "Aso Oke",
+          "Pleats",
+          "Owambe",
+          "Fabric"
+        ]
       },
       {
         "saysoWord": "Layered Aso-Ebi Topper",
-        "forbiddenWords": ["Gele", "Woman", "Fold", "Hair", "Makeup"]
+        "forbiddenWords": [
+          "Woman",
+          "Fold",
+          "Hair",
+          "Makeup"
+        ]
       }
     ]
   },
@@ -401,15 +711,33 @@
     "clueCards": [
       {
         "saysoWord": "Lagos Island Fabric Maze",
-        "forbiddenWords": ["Balogun", "Market", "Shop", "Lace", "Crowd"]
+        "forbiddenWords": [
+          "Balogun",
+          "Market",
+          "Shop",
+          "Lace",
+          "Crowd"
+        ]
       },
       {
         "saysoWord": "Bargain-Hunter Wholesale Hub",
-        "forbiddenWords": ["Balogun", "Buy", "Price", "Trader", "Island"]
+        "forbiddenWords": [
+          "Balogun",
+          "Buy",
+          "Price",
+          "Trader",
+          "Island"
+        ]
       },
       {
         "saysoWord": "Bustling Open-Air Commercial Street",
-        "forbiddenWords": ["Balogun", "Lagos", "Cloth", "Vendor", "Stall"]
+        "forbiddenWords": [
+          "Balogun",
+          "Lagos",
+          "Cloth",
+          "Vendor",
+          "Stall"
+        ]
       }
     ]
   },
@@ -421,15 +749,33 @@
     "clueCards": [
       {
         "saysoWord": "Green-and-White Football Squad",
-        "forbiddenWords": ["Super", "Eagles", "Jersey", "AFCON", "Goal"]
+        "forbiddenWords": [
+          "Super",
+          "Eagles",
+          "Jersey",
+          "AFCON",
+          "Goal"
+        ]
       },
       {
         "saysoWord": "Three-Time African Champions",
-        "forbiddenWords": ["Eagles", "Nigeria", "Cup", "Pitch", "Coach"]
+        "forbiddenWords": [
+          "Eagles",
+          "Nigeria",
+          "Cup",
+          "Pitch",
+          "Coach"
+        ]
       },
       {
         "saysoWord": "National Men's Eleven",
-        "forbiddenWords": ["Super", "Eagles", "Stadium", "Ball", "Striker"]
+        "forbiddenWords": [
+          "Super",
+          "Eagles",
+          "Stadium",
+          "Ball",
+          "Striker"
+        ]
       }
     ]
   },
@@ -441,15 +787,30 @@
     "clueCards": [
       {
         "saysoWord": "Backup Power Machine",
-        "forbiddenWords": ["Generator", "Fuel", "NEPA", "Light", "Noise"]
+        "forbiddenWords": [
+          "Fuel",
+          "NEPA",
+          "Light",
+          "Noise"
+        ]
       },
       {
         "saysoWord": "Pull-Cord Courtyard Engine",
-        "forbiddenWords": ["Generator", "Petrol", "Start", "I-Better-Pass", "Electricity"]
+        "forbiddenWords": [
+          "Petrol",
+          "Start",
+          "I-Better-Pass",
+          "Electricity"
+        ]
       },
       {
         "saysoWord": "Evening Neighbourhood Hum",
-        "forbiddenWords": ["Generator", "Sound", "Dark", "Switch", "Changeover"]
+        "forbiddenWords": [
+          "Sound",
+          "Dark",
+          "Switch",
+          "Changeover"
+        ]
       }
     ]
   },
@@ -461,15 +822,30 @@
     "clueCards": [
       {
         "saysoWord": "Fried Bean Fritters",
-        "forbiddenWords": ["Akara", "Beans", "Oil", "Breakfast", "Ball"]
+        "forbiddenWords": [
+          "Beans",
+          "Oil",
+          "Breakfast",
+          "Ball"
+        ]
       },
       {
         "saysoWord": "Saturday Pap Companion",
-        "forbiddenWords": ["Akara", "Ogi", "Bread", "Morning", "Pepper"]
+        "forbiddenWords": [
+          "Ogi",
+          "Bread",
+          "Morning",
+          "Pepper"
+        ]
       },
       {
         "saysoWord": "Golden Roadside Morning Balls",
-        "forbiddenWords": ["Akara", "Fry", "Street", "Onion", "Beans"]
+        "forbiddenWords": [
+          "Fry",
+          "Street",
+          "Onion",
+          "Beans"
+        ]
       }
     ]
   },
@@ -481,15 +857,33 @@
     "clueCards": [
       {
         "saysoWord": "Northern Royal Horse Parade",
-        "forbiddenWords": ["Durbar", "Horse", "Emir", "Kano", "Eid"]
+        "forbiddenWords": [
+          "Durbar",
+          "Horse",
+          "Emir",
+          "Kano",
+          "Eid"
+        ]
       },
       {
         "saysoWord": "Sallah Equestrian Procession",
-        "forbiddenWords": ["Durbar", "Trumpet", "Rider", "Palace", "Festival"]
+        "forbiddenWords": [
+          "Durbar",
+          "Trumpet",
+          "Rider",
+          "Palace",
+          "Festival"
+        ]
       },
       {
         "saysoWord": "Regal Cavalry Pageant",
-        "forbiddenWords": ["Durbar", "Kakaki", "Turban", "Zaria", "Parade"]
+        "forbiddenWords": [
+          "Durbar",
+          "Kakaki",
+          "Turban",
+          "Zaria",
+          "Parade"
+        ]
       }
     ]
   },
@@ -501,15 +895,33 @@
     "clueCards": [
       {
         "saysoWord": "Igbo Harvest Thanksgiving",
-        "forbiddenWords": ["New Yam", "Iri Ji", "Farm", "August", "Roast"]
+        "forbiddenWords": [
+          "New Yam",
+          "Iri Ji",
+          "Farm",
+          "August",
+          "Roast"
+        ]
       },
       {
         "saysoWord": "First Tuber Celebration",
-        "forbiddenWords": ["Yam", "Harvest", "Festival", "Palm Oil", "Masquerade"]
+        "forbiddenWords": [
+          "Yam",
+          "Harvest",
+          "Festival",
+          "Palm Oil",
+          "Masquerade"
+        ]
       },
       {
         "saysoWord": "Eastern Community Feast",
-        "forbiddenWords": ["New Yam", "Village", "Dance", "Igwe", "Crop"]
+        "forbiddenWords": [
+          "New Yam",
+          "Village",
+          "Dance",
+          "Igwe",
+          "Crop"
+        ]
       }
     ]
   },
@@ -521,15 +933,30 @@
     "clueCards": [
       {
         "saysoWord": "Party Starter Platter",
-        "forbiddenWords": ["Small Chops", "Samosa", "Spring Roll", "Puff-puff", "Tray"]
+        "forbiddenWords": [
+          "Samosa",
+          "Spring Roll",
+          "Puff-puff",
+          "Tray"
+        ]
       },
       {
         "saysoWord": "Reception Bite-Sized Appetisers",
-        "forbiddenWords": ["Small Chops", "Wedding", "Gizzard", "Toothpick", "Snack"]
+        "forbiddenWords": [
+          "Wedding",
+          "Gizzard",
+          "Toothpick",
+          "Snack"
+        ]
       },
       {
         "saysoWord": "Pre-Jollof Finger Food",
-        "forbiddenWords": ["Small Chops", "Fried", "Box", "Event", "Pepper"]
+        "forbiddenWords": [
+          "Fried",
+          "Box",
+          "Event",
+          "Pepper"
+        ]
       }
     ]
   },
@@ -541,15 +968,31 @@
     "clueCards": [
       {
         "saysoWord": "Presidential Monolith Backdrop",
-        "forbiddenWords": ["Aso Rock", "Abuja", "President", "Villa", "Stone"]
+        "forbiddenWords": [
+          "Abuja",
+          "President",
+          "Villa",
+          "Stone"
+        ]
       },
       {
         "saysoWord": "Capital City Granite Giant",
-        "forbiddenWords": ["Aso", "Rock", "Government", "Hill", "FCT"]
+        "forbiddenWords": [
+          "Aso",
+          "Rock",
+          "Government",
+          "Hill",
+          "FCT"
+        ]
       },
       {
         "saysoWord": "Seat of Executive Power",
-        "forbiddenWords": ["Aso Rock", "State House", "Abuja", "Cliff", "Leader"]
+        "forbiddenWords": [
+          "State House",
+          "Abuja",
+          "Cliff",
+          "Leader"
+        ]
       }
     ]
   },
@@ -561,15 +1004,30 @@
     "clueCards": [
       {
         "saysoWord": "Steamed Bean Pudding",
-        "forbiddenWords": ["Moi-moi", "Beans", "Leaf", "Egg", "Fish"]
+        "forbiddenWords": [
+          "Beans",
+          "Leaf",
+          "Egg",
+          "Fish"
+        ]
       },
       {
         "saysoWord": "Uma-Leaf Savoury Parcel",
-        "forbiddenWords": ["Moi-moi", "Wrap", "Steam", "Orange", "Jollof"]
+        "forbiddenWords": [
+          "Wrap",
+          "Steam",
+          "Orange",
+          "Jollof"
+        ]
       },
       {
         "saysoWord": "Blended Cowpea Loaf",
-        "forbiddenWords": ["Moi-moi", "Pepper", "Tin", "Soft", "Protein"]
+        "forbiddenWords": [
+          "Pepper",
+          "Tin",
+          "Soft",
+          "Protein"
+        ]
       }
     ]
   },
@@ -581,15 +1039,30 @@
     "clueCards": [
       {
         "saysoWord": "Commercial Motorbike Taxi",
-        "forbiddenWords": ["Okada", "Bike", "Helmet", "Rider", "Traffic"]
+        "forbiddenWords": [
+          "Bike",
+          "Helmet",
+          "Rider",
+          "Traffic"
+        ]
       },
       {
         "saysoWord": "Two-Wheel Shortcut Transport",
-        "forbiddenWords": ["Okada", "Motorcycle", "Fast", "Street", "Passenger"]
+        "forbiddenWords": [
+          "Motorcycle",
+          "Fast",
+          "Street",
+          "Passenger"
+        ]
       },
       {
         "saysoWord": "Estate Gate Quick Drop",
-        "forbiddenWords": ["Okada", "Ride", "Fare", "Wheels", "Road"]
+        "forbiddenWords": [
+          "Ride",
+          "Fare",
+          "Wheels",
+          "Road"
+        ]
       }
     ]
   },
@@ -601,15 +1074,30 @@
     "clueCards": [
       {
         "saysoWord": "Abeokuta Indigo Textile",
-        "forbiddenWords": ["Adire", "Dye", "Blue", "Cloth", "Tie"]
+        "forbiddenWords": [
+          "Dye",
+          "Blue",
+          "Cloth",
+          "Tie"
+        ]
       },
       {
         "saysoWord": "Hand-Patterned Resist Fabric",
-        "forbiddenWords": ["Adire", "Wax", "Yoruba", "Print", "Wear"]
+        "forbiddenWords": [
+          "Wax",
+          "Yoruba",
+          "Print",
+          "Wear"
+        ]
       },
       {
         "saysoWord": "Traditional Artisan Dye Cloth",
-        "forbiddenWords": ["Adire", "Cotton", "Design", "Ogun", "Indigo"]
+        "forbiddenWords": [
+          "Cotton",
+          "Design",
+          "Ogun",
+          "Indigo"
+        ]
       }
     ]
   },
@@ -621,15 +1109,32 @@
     "clueCards": [
       {
         "saysoWord": "Spicy Aromatic Broth",
-        "forbiddenWords": ["Pepper", "Soup", "Hot", "Goat", "Catfish"]
+        "forbiddenWords": [
+          "Pepper",
+          "Soup",
+          "Hot",
+          "Goat",
+          "Catfish"
+        ]
       },
       {
         "saysoWord": "Point-and-Kill Evening Bowl",
-        "forbiddenWords": ["Pepper Soup", "Fish", "Spicy", "Joint", "Watery"]
+        "forbiddenWords": [
+          "Fish",
+          "Spicy",
+          "Joint",
+          "Watery"
+        ]
       },
       {
         "saysoWord": "Cold-Weather Herbal Liquid",
-        "forbiddenWords": ["Pepper", "Soup", "Uda", "Uziza", "Drink"]
+        "forbiddenWords": [
+          "Pepper",
+          "Soup",
+          "Uda",
+          "Uziza",
+          "Drink"
+        ]
       }
     ]
   },
@@ -641,15 +1146,30 @@
     "clueCards": [
       {
         "saysoWord": "Guitar-Led West African Groove",
-        "forbiddenWords": ["Highlife", "Music", "Band", "Igbo", "Brass"]
+        "forbiddenWords": [
+          "Music",
+          "Band",
+          "Igbo",
+          "Brass"
+        ]
       },
       {
         "saysoWord": "Classic Palm-Wine Lounge Sound",
-        "forbiddenWords": ["Highlife", "Osadebe", "Flavour", "Trumpet", "Dance"]
+        "forbiddenWords": [
+          "Osadebe",
+          "Flavour",
+          "Trumpet",
+          "Dance"
+        ]
       },
       {
         "saysoWord": "Timeless Melodic Party Rhythm",
-        "forbiddenWords": ["Highlife", "Old School", "Guitar", "East", "Song"]
+        "forbiddenWords": [
+          "Old School",
+          "Guitar",
+          "East",
+          "Song"
+        ]
       }
     ]
   },
@@ -661,16 +1181,820 @@
     "clueCards": [
       {
         "saysoWord": "Street Corner Cash Dispenser",
-        "forbiddenWords": ["POS", "Agent", "ATM", "Withdraw", "Card"]
+        "forbiddenWords": [
+          "POS",
+          "Agent",
+          "ATM",
+          "Withdraw",
+          "Card"
+        ]
       },
       {
         "saysoWord": "Umbrella Transfer Kiosk",
-        "forbiddenWords": ["POS", "Charge", "Cash", "Machine", "Bank"]
+        "forbiddenWords": [
+          "POS",
+          "Charge",
+          "Cash",
+          "Machine",
+          "Bank"
+        ]
       },
       {
         "saysoWord": "Neighbourhood Instant Withdrawal Booth",
-        "forbiddenWords": ["POS", "Naira", "Pin", "Receipt", "Network"]
+        "forbiddenWords": [
+          "POS",
+          "Naira",
+          "Pin",
+          "Receipt",
+          "Network"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "forb-025",
+    "category": "Politics & Elections",
+    "mode": "forbidden",
+    "saysoWord": "POLITICAL PARTY",
+    "forbiddenWords": [
+      "Ballot",
+      "Candidate",
+      "Manifesto",
+      "Campaign",
+      "Voters"
+    ]
+  },
+  {
+    "id": "forb-026",
+    "category": "Politics & Elections",
+    "mode": "forbidden",
+    "saysoWord": "INEC",
+    "forbiddenWords": [
+      "Election",
+      "Commission",
+      "Ballot",
+      "BVAS",
+      "Voter"
+    ]
+  },
+  {
+    "id": "forb-027",
+    "category": "Politics & Elections",
+    "mode": "forbidden",
+    "saysoWord": "VOTER CARD",
+    "forbiddenWords": [
+      "PVC",
+      "INEC",
+      "Ballot",
+      "Election",
+      "Polling Unit"
+    ]
+  },
+  {
+    "id": "forb-028",
+    "category": "Politics & Elections",
+    "mode": "forbidden",
+    "saysoWord": "CAMPAIGN RALLY",
+    "forbiddenWords": [
+      "Candidate",
+      "Crowd",
+      "Megaphone",
+      "Manifesto",
+      "Stadium"
+    ]
+  },
+  {
+    "id": "forb-029",
+    "category": "Politics & Elections",
+    "mode": "forbidden",
+    "saysoWord": "GUBERNATORIAL ELECTION",
+    "forbiddenWords": [
+      "State",
+      "Governor",
+      "Ballot",
+      "Candidate",
+      "INEC"
+    ]
+  },
+  {
+    "id": "forb-030",
+    "category": "Travel & Transport",
+    "mode": "forbidden",
+    "saysoWord": "MOTOR PARK",
+    "forbiddenWords": [
+      "Bus",
+      "Agbero",
+      "Luggage",
+      "Ticket",
+      "Terminal"
+    ]
+  },
+  {
+    "id": "forb-031",
+    "category": "Travel & Transport",
+    "mode": "forbidden",
+    "saysoWord": "DANFO",
+    "forbiddenWords": [
+      "Yellow",
+      "Lagos",
+      "Bus",
+      "Conductor",
+      "Molue"
+    ]
+  },
+  {
+    "id": "forb-032",
+    "category": "Travel & Transport",
+    "mode": "forbidden",
+    "saysoWord": "OKADA",
+    "forbiddenWords": [
+      "Motorcycle",
+      "Helmet",
+      "Rider",
+      "Commercial",
+      "Road"
+    ]
+  },
+  {
+    "id": "forb-033",
+    "category": "Travel & Transport",
+    "mode": "forbidden",
+    "saysoWord": "BRT",
+    "forbiddenWords": [
+      "Bus",
+      "Lagos",
+      "Lane",
+      "Ticket",
+      "Lagbus"
+    ]
+  },
+  {
+    "id": "forb-034",
+    "category": "Travel & Transport",
+    "mode": "forbidden",
+    "saysoWord": "BUS CONDUCTOR",
+    "forbiddenWords": [
+      "Danfo",
+      "Change",
+      "Fare",
+      "Shout",
+      "Door"
+    ]
+  },
+  {
+    "id": "opp-019",
+    "category": "Market & Money",
+    "mode": "opposites",
+    "promptWord": "EXPENSIVE",
+    "oppositeWord": "CHEAP",
+    "forbiddenWords": [
+      "Cost",
+      "Price",
+      "Naira",
+      "Affordable",
+      "Value"
+    ]
+  },
+  {
+    "id": "opp-020",
+    "category": "Everyday Opposites",
+    "mode": "opposites",
+    "promptWord": "FULL",
+    "oppositeWord": "EMPTY",
+    "forbiddenWords": [
+      "Tank",
+      "Cup",
+      "Bus",
+      "House",
+      "Capacity"
+    ]
+  },
+  {
+    "id": "opp-021",
+    "category": "Everyday Opposites",
+    "mode": "opposites",
+    "promptWord": "FAST",
+    "oppositeWord": "SLOW",
+    "forbiddenWords": [
+      "Speed",
+      "Danfo",
+      "Okada",
+      "Traffic",
+      "Quick"
+    ]
+  },
+  {
+    "id": "opp-022",
+    "category": "Everyday Opposites",
+    "mode": "opposites",
+    "promptWord": "HEAVY",
+    "oppositeWord": "LIGHT",
+    "forbiddenWords": [
+      "Weight",
+      "Bag",
+      "Lift",
+      "Load",
+      "Feather"
+    ]
+  },
+  {
+    "id": "opp-023",
+    "category": "Travel & Transport",
+    "mode": "opposites",
+    "promptWord": "ARRIVAL",
+    "oppositeWord": "DEPARTURE",
+    "forbiddenWords": [
+      "Airport",
+      "Bus",
+      "Travel",
+      "Leave",
+      "Return"
+    ]
+  },
+  {
+    "id": "opp-024",
+    "category": "Everyday Opposites",
+    "mode": "opposites",
+    "promptWord": "UP",
+    "oppositeWord": "DOWN",
+    "forbiddenWords": [
+      "Elevator",
+      "Mountain",
+      "Direction",
+      "Above",
+      "Below"
+    ]
+  },
+  {
+    "id": "opp-025",
+    "category": "Politics & Society",
+    "mode": "opposites",
+    "promptWord": "RICH",
+    "oppositeWord": "POOR",
+    "forbiddenWords": [
+      "Money",
+      "Wealth",
+      "Poverty",
+      "Oil",
+      "Class"
+    ]
+  },
+  {
+    "id": "opp-026",
+    "category": "Politics & Society",
+    "mode": "opposites",
+    "promptWord": "PEACE",
+    "oppositeWord": "WAR",
+    "forbiddenWords": [
+      "Conflict",
+      "Calm",
+      "Security",
+      "Election",
+      "Army"
+    ]
+  },
+  {
+    "id": "opp-027",
+    "category": "Places & Society",
+    "mode": "opposites",
+    "promptWord": "RURAL",
+    "oppositeWord": "URBAN",
+    "forbiddenWords": [
+      "Village",
+      "City",
+      "Lagos",
+      "Road",
+      "Population"
+    ]
+  },
+  {
+    "id": "opp-028",
+    "category": "Everyday Naija",
+    "mode": "opposites",
+    "promptWord": "PUBLIC HOLIDAY",
+    "oppositeWord": "WORKDAY",
+    "forbiddenWords": [
+      "Monday",
+      "Office",
+      "School",
+      "Rest",
+      "Festival"
+    ]
+  },
+  {
+    "id": "clues-019",
+    "category": "Politics & Elections",
+    "mode": "clues",
+    "targetWord": "PVC",
+    "clueCards": [
+      {
+        "saysoWord": "Coloured Plastic Election Card",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      },
+      {
+        "saysoWord": "Ballot Box Identity Proof",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      },
+      {
+        "saysoWord": "INEC Voter Pass",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clues-020",
+    "category": "Music & Culture",
+    "mode": "clues",
+    "targetWord": "STREET JAMB",
+    "clueCards": [
+      {
+        "saysoWord": "Afrobeats Concert Queue",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      },
+      {
+        "saysoWord": "Roadside Party Lineup",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      },
+      {
+        "saysoWord": "Nigerian Festival Rush",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clues-021",
+    "category": "Politics & Society",
+    "mode": "clues",
+    "targetWord": "CORRUPTION",
+    "clueCards": [
+      {
+        "saysoWord": "Public Money Missing",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      },
+      {
+        "saysoWord": "Bribe and Kickback Problem",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      },
+      {
+        "saysoWord": "Leader and Contract Scandal",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clues-022",
+    "category": "Politics & Elections",
+    "mode": "clues",
+    "targetWord": "ELECTION PETITION",
+    "clueCards": [
+      {
+        "saysoWord": "Court Challenge to a Result",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      },
+      {
+        "saysoWord": "Defeated Candidate Complaint",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      },
+      {
+        "saysoWord": "Ballot-Result Legal Battle",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clues-023",
+    "category": "Politics & Elections",
+    "mode": "clues",
+    "targetWord": "OPPOSITION PARTY",
+    "clueCards": [
+      {
+        "saysoWord": "Non-Governing Political Group",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      },
+      {
+        "saysoWord": "Election Ruling-Party Challenger",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      },
+      {
+        "saysoWord": "Second-Place Camp",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clues-024",
+    "category": "Travel & Accommodation",
+    "mode": "clues",
+    "targetWord": "MOTEL",
+    "clueCards": [
+      {
+        "saysoWord": "Short-Rest Roadside Room",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      },
+      {
+        "saysoWord": "Hourly-Check-in Lodge",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      },
+      {
+        "saysoWord": "Couple-Friendly Stopover",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clues-025",
+    "category": "Travel & Transport",
+    "mode": "clues",
+    "targetWord": "BUS PARK",
+    "clueCards": [
+      {
+        "saysoWord": "Vehicle Loading Ground",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      },
+      {
+        "saysoWord": "Interstate Terminal",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      },
+      {
+        "saysoWord": "Busy Luggage and Ticket Yard",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clues-026",
+    "category": "Travel & Transport",
+    "mode": "clues",
+    "targetWord": "PARK AND CHOP",
+    "clueCards": [
+      {
+        "saysoWord": "Load Your Bag and Eat",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      },
+      {
+        "saysoWord": "Motor-Park Quick Meal",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      },
+      {
+        "saysoWord": "Rest-Stop Roadside Food",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clues-027",
+    "category": "Travel & Transport",
+    "mode": "clues",
+    "targetWord": "TOLLGATE",
+    "clueCards": [
+      {
+        "saysoWord": "Road Payment Booth",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      },
+      {
+        "saysoWord": "Barrier with Cash or Card",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      },
+      {
+        "saysoWord": "Highway Entry Fee Station",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clues-028",
+    "category": "Travel & Transport",
+    "mode": "clues",
+    "targetWord": "NIGHT BUS",
+    "clueCards": [
+      {
+        "saysoWord": "After-Dark Interstate Trip",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      },
+      {
+        "saysoWord": "Sleeper-Coach Journey",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      },
+      {
+        "saysoWord": "Overnight Lagos Departure",
+        "forbiddenWords": [
+          "Answer",
+          "Nigerian",
+          "Guess",
+          "Target"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "forb-035",
+    "category": "Food & Nightlife",
+    "mode": "forbidden",
+    "saysoWord": "BUSH MEAT",
+    "forbiddenWords": [
+      "Game",
+      "Wild Animal",
+      "Pepper Soup",
+      "Bush",
+      "Smoked"
+    ]
+  },
+  {
+    "id": "forb-036",
+    "category": "Fashion & Beauty",
+    "mode": "forbidden",
+    "saysoWord": "GELLA GELLA",
+    "forbiddenWords": [
+      "Hair",
+      "Braids",
+      "Attachment",
+      "Weave",
+      "Salon"
+    ]
+  },
+  {
+    "id": "opp-029",
+    "category": "Weather & Travel",
+    "mode": "opposites",
+    "promptWord": "DEPARTURE",
+    "oppositeWord": "ARRIVAL",
+    "forbiddenWords": [
+      "Leave",
+      "Airport",
+      "Return",
+      "Journey",
+      "Landing"
+    ]
+  },
+  {
+    "id": "opp-030",
+    "category": "Power & Money",
+    "mode": "opposites",
+    "promptWord": "CHARGE",
+    "oppositeWord": "DISCHARGE",
+    "forbiddenWords": [
+      "Battery",
+      "Phone",
+      "Power",
+      "Credit",
+      "Inverter"
+    ]
+  },
+  {
+    "id": "clues-029",
+    "category": "Relationships & Culture",
+    "mode": "clues",
+    "targetWord": "BRIDAL TRAIN",
+    "clueCards": [
+      {
+        "saysoWord": "Wedding Friends in Matching Clothes",
+        "forbiddenWords": [
+          "Bridal",
+          "Train",
+          "Wedding",
+          "Bride",
+          "Aso Ebi"
+        ]
+      },
+      {
+        "saysoWord": "Owambe Parade with Bridesmaids",
+        "forbiddenWords": [
+          "Bridal",
+          "Train",
+          "Marriage",
+          "Dance",
+          "Dress"
+        ]
+      },
+      {
+        "saysoWord": "Matching Entourage Beside the Bride",
+        "forbiddenWords": [
+          "Bridal",
+          "Train",
+          "Wedding",
+          "Friends",
+          "Photo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clues-030",
+    "category": "Music & Culture",
+    "mode": "clues",
+    "targetWord": "DJ",
+    "clueCards": [
+      {
+        "saysoWord": "Wedding Booth Song Controller",
+        "forbiddenWords": [
+          "Music",
+          "Party",
+          "Disc",
+          "Mix"
+        ]
+      },
+      {
+        "saysoWord": "Microphone Person Reading the Dancefloor",
+        "forbiddenWords": [
+          "Music",
+          "Owambe",
+          "Record",
+          "Club"
+        ]
+      },
+      {
+        "saysoWord": "Playlist Mixer under Neon Lights",
+        "forbiddenWords": [
+          "Song",
+          "Party",
+          "Turntable",
+          "Speaker"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clues-031",
+    "category": "Market & Commerce",
+    "mode": "clues",
+    "targetWord": "MARKET HAGGLING",
+    "clueCards": [
+      {
+        "saysoWord": "Buyer and Seller Price Battle",
+        "forbiddenWords": [
+          "Market",
+          "Haggle",
+          "Bargain",
+          "Price",
+          "Seller"
+        ]
+      },
+      {
+        "saysoWord": "Half-Price Request at the Stall",
+        "forbiddenWords": [
+          "Market",
+          "Money",
+          "Discount",
+          "Goods",
+          "Trader"
+        ]
+      },
+      {
+        "saysoWord": "Negotiation before the Final Naira",
+        "forbiddenWords": [
+          "Market",
+          "Buy",
+          "Sell",
+          "Customer",
+          "Cost"
+        ]
       }
     ]
   }
 ]
+
