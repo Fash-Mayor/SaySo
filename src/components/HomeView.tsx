@@ -106,9 +106,9 @@ export function HomeView({
           {/* Left Column: Brand pitch + Join/Host Action Card */}
           <div className="lg:col-span-6 flex flex-col justify-between gap-6">
             <div className="space-y-3">
-              <p className="text-xs font-medium text-[#5A665E]">
+              {/* <p className="text-xs font-medium text-[#5A665E]">
                 Nigerian Party Word Game · Live Phone Sync · 100-Second Turns
-              </p>
+              </p> */}
               <h1 className="font-display text-4xl sm:text-5xl font-extrabold tracking-tight text-[#141A16] leading-[1.08]">
                 Think fast. Watch your words. Bring the house down.
               </h1>
