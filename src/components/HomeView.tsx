@@ -29,6 +29,7 @@ export function HomeView({
   const [heroImgFailed, setHeroImgFailed] = useState(false);
 
   const isConnecting = connectionStatus === 'connecting';
+  const isDisconnected = connectionStatus === 'reconnecting' || connectionStatus === 'disconnected';
 
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
@@ -81,7 +82,7 @@ export function HomeView({
             <button
               type="button"
               onClick={onToggleMute}
-              className="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-xl text-[#4A554E] hover:bg-[#ECE8DF] transition-colors"
+              className="min-h-11 min-w-11 flex items-center justify-center rounded-xl text-[#4A554E] hover:bg-[#ECE8DF] transition-colors"
               aria-label={muted ? 'Unmute sound effects' : 'Mute sound effects'}
               title={muted ? 'Unmute sounds' : 'Mute sounds'}
             >
@@ -90,7 +91,7 @@ export function HomeView({
             <button
               type="button"
               onClick={onOpenRules}
-              className="md:hidden min-h-[44px] px-3 rounded-xl text-sm font-semibold text-[#141A16] hover:bg-[#ECE8DF] transition-colors inline-flex items-center gap-1.5 whitespace-nowrap shrink-0"
+              className="md:hidden min-h-11 px-3 rounded-xl text-sm font-semibold text-[#141A16] hover:bg-[#ECE8DF] transition-colors inline-flex items-center gap-1.5 whitespace-nowrap shrink-0"
             >
               <BookOpen className="w-4 h-4" />
               Rules
@@ -129,7 +130,7 @@ export function HomeView({
                   role="tab"
                   aria-selected={tab === 'join'}
                   onClick={() => setTab('join')}
-                  className={`min-h-[44px] px-4 py-2 rounded-lg text-sm font-semibold transition-all whitespace-nowrap ${
+                  className={`min-h-11 px-4 py-2 rounded-lg text-sm font-semibold transition-all whitespace-nowrap ${
                     tab === 'join'
                       ? 'bg-white text-[#141A16] shadow-xs'
                       : 'text-[#5A665E] hover:text-[#141A16]'
@@ -142,7 +143,7 @@ export function HomeView({
                   role="tab"
                   aria-selected={tab === 'host'}
                   onClick={() => setTab('host')}
-                  className={`min-h-[44px] px-4 py-2 rounded-lg text-sm font-semibold transition-all whitespace-nowrap ${
+                  className={`min-h-11 px-4 py-2 rounded-lg text-sm font-semibold transition-all whitespace-nowrap ${
                     tab === 'host'
                       ? 'bg-white text-[#141A16] shadow-xs'
                       : 'text-[#5A665E] hover:text-[#141A16]'
@@ -172,7 +173,7 @@ export function HomeView({
                       onChange={(e) => setRoomCode(e.target.value.toUpperCase().replace(/[^A-Z0-9]/g, ''))}
                       placeholder="e.g. NAIJA"
                       required
-                      className="w-full min-h-[50px] px-4 rounded-xl border border-[#D7D2C5] bg-[#FCFBF8] font-mono text-lg font-bold tracking-widest text-[#141A16] placeholder:text-[#9AA39C] placeholder:font-normal placeholder:tracking-normal focus:border-[#0B7A4B]"
+                      className="w-full min-h-12.5 px-4 rounded-xl border border-[#D7D2C5] bg-[#FCFBF8] font-mono text-lg font-bold tracking-widest text-[#141A16] placeholder:text-[#9AA39C] placeholder:font-normal placeholder:tracking-normal focus:border-[#0B7A4B]"
                     />
                   </div>
                 )}
@@ -193,7 +194,7 @@ export function HomeView({
                     onChange={(e) => setPlayerName(e.target.value)}
                     placeholder={tab === 'host' ? 'e.g. Tunde (Referee)' : 'e.g. Chidinma'}
                     required
-                    className="w-full min-h-[50px] px-4 rounded-xl border border-[#D7D2C5] bg-[#FCFBF8] text-base font-medium text-[#141A16] placeholder:text-[#9AA39C] focus:border-[#0B7A4B]"
+                    className="w-full min-h-12.5 px-4 rounded-xl border border-[#D7D2C5] bg-[#FCFBF8] text-base font-medium text-[#141A16] placeholder:text-[#9AA39C] focus:border-[#0B7A4B]"
                   />
                 </div>
 
@@ -207,14 +208,17 @@ export function HomeView({
                   type="submit"
                   disabled={
                     isConnecting ||
+                    isDisconnected ||
                     !playerName.trim() ||
                     (tab === 'join' && roomCode.trim().length < 4)
                   }
-                  className="w-full min-h-[52px] px-6 py-3 rounded-xl bg-[#0B7A4B] hover:bg-[#09633C] disabled:bg-[#9BB5A8] text-white font-semibold text-base transition-colors inline-flex items-center justify-center gap-2 whitespace-nowrap active:scale-[0.99]"
+                  className="w-full min-h-13 px-6 py-3 rounded-xl bg-[#0B7A4B] hover:bg-[#09633C] disabled:bg-[#9BB5A8] text-white font-semibold text-base transition-colors inline-flex items-center justify-center gap-2 whitespace-nowrap active:scale-[0.99]"
                 >
                   <span>
                     {isConnecting
                       ? 'Connecting...'
+                      : isDisconnected
+                        ? 'Server Reconnecting...'
                       : tab === 'host'
                         ? 'Create Lobby'
                         : 'Enter Lobby'}
@@ -227,7 +231,7 @@ export function HomeView({
 
           {/* Right Column: Hero Artwork + Sample Card Preview */}
           <div className="lg:col-span-6 flex">
-            <div className="relative w-full min-h-[320px] lg:h-full rounded-2xl overflow-hidden border border-[#E6E2D8] bg-[#13241E]">
+            <div className="relative w-full min-h-80 lg:h-full rounded-2xl overflow-hidden border border-[#E6E2D8] bg-[#13241E]">
               {!heroImgFailed ? (
                 <img
                   src={HERO_IMAGE}
@@ -237,11 +241,11 @@ export function HomeView({
                   className="w-full h-full object-cover"
                 />
               ) : (
-                <div className="w-full h-full bg-gradient-to-br from-[#0B7A4B] via-[#13241E] to-[#3730A3]" />
+                <div className="w-full h-full bg-linear-to-br from-[#0B7A4B] via-[#13241E] to-[#3730A3]" />
               )}
 
               {/* Measured Scrim for Contrast */}
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0C1814]/92 via-[#0C1814]/45 to-transparent" />
+              <div className="absolute inset-0 bg-linear-to-t from-[#0C1814]/92 via-[#0C1814]/45 to-transparent" />
 
               {/* Authentic Sample Card Preview anchored cleanly at bottom */}
               <div className="absolute inset-x-4 bottom-4 sm:inset-x-6 sm:bottom-6 bg-white/96 backdrop-blur-sm rounded-xl p-4 sm:p-5 border border-white/60 shadow-lg">
